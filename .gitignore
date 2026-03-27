@@ -1,0 +1,29 @@
+# 知識庫 .gitignore
+
+# 敏感資訊（本地）
+.env
+*.enc
+*.key
+*.token
+config.json
+
+# 個人記憶（不同步）
+MEMORY.md
+
+# 臨時檔案
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# 編譯產物
+node_modules/
+__pycache__/
+*.pyc
+
+# 數據檔案
+data/*.json
+!data/.gitkeep
+state/*.json
+!state/.gitkeep
